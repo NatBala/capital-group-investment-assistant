@@ -1,0 +1,832 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: Capital Group Investment Assistant API
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: openai
+    description: OpenAI AI chat, image, and audio operations
+  - name: portfolio
+    description: Portfolio and investment data
+  - name: report
+    description: Pitch book and report generation
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /openai/conversations:
+    get:
+      operationId: listOpenaiConversations
+      tags: [openai]
+      summary: List all conversations
+      responses:
+        "200":
+          description: List of conversations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/OpenaiConversation"
+    post:
+      operationId: createOpenaiConversation
+      tags: [openai]
+      summary: Create a new conversation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateOpenaiConversationBody"
+      responses:
+        "201":
+          description: Created conversation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/OpenaiConversation"
+
+  /openai/conversations/{id}:
+    get:
+      operationId: getOpenaiConversation
+      tags: [openai]
+      summary: Get conversation with messages
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Conversation with messages
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/OpenaiConversationWithMessages"
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/OpenaiError"
+    delete:
+      operationId: deleteOpenaiConversation
+      tags: [openai]
+      summary: Delete a conversation
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/OpenaiError"
+
+  /openai/conversations/{id}/messages:
+    get:
+      operationId: listOpenaiMessages
+      tags: [openai]
+      summary: List messages in a conversation
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of messages
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/OpenaiMessage"
+    post:
+      operationId: sendOpenaiMessage
+      tags: [openai]
+      summary: Send a text message and receive a streaming text response
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SendOpenaiMessageBody"
+      responses:
+        "200":
+          description: SSE stream of assistant text chunks
+          content:
+            text/event-stream: {}
+
+  /openai/conversations/{id}/voice-messages:
+    post:
+      operationId: sendOpenaiVoiceMessage
+      tags: [openai]
+      summary: Send audio and receive a streaming voice response
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SendOpenaiVoiceMessageBody"
+      responses:
+        "200":
+          description: SSE stream of transcript and audio chunks
+          content:
+            text/event-stream: {}
+
+  /portfolio/plan-snapshot:
+    get:
+      operationId: getPlanSnapshot
+      tags: [portfolio]
+      summary: Get plan snapshot metrics
+      responses:
+        "200":
+          description: Plan snapshot data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlanSnapshot"
+
+  /portfolio/allocation:
+    get:
+      operationId: getAllocation
+      tags: [portfolio]
+      summary: Get allocation analysis data
+      responses:
+        "200":
+          description: Allocation analysis
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AllocationAnalysis"
+
+  /portfolio/holdings:
+    get:
+      operationId: getHoldings
+      tags: [portfolio]
+      summary: Get holdings analysis data
+      responses:
+        "200":
+          description: Holdings data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HoldingsAnalysis"
+
+  /portfolio/proposals:
+    get:
+      operationId: getProposals
+      tags: [portfolio]
+      summary: Get proposal builder changes
+      responses:
+        "200":
+          description: Proposal data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ProposalData"
+
+  /portfolio/participant-outcomes:
+    get:
+      operationId: getParticipantOutcomes
+      tags: [portfolio]
+      summary: Get participant outcomes data
+      responses:
+        "200":
+          description: Participant outcomes
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ParticipantOutcomes"
+
+  /portfolio/advisor-copilot-context:
+    get:
+      operationId: getAdvisorCopilotContext
+      tags: [portfolio]
+      summary: Get advisor copilot context for AI conversations
+      responses:
+        "200":
+          description: Copilot context data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AdvisorCopilotContext"
+
+  /report/generate:
+    post:
+      operationId: generatePitchBook
+      tags: [report]
+      summary: Generate a pitch book report using AI
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/GeneratePitchBookBody"
+      responses:
+        "200":
+          description: SSE stream of pitch book sections
+          content:
+            text/event-stream: {}
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    OpenaiConversation:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+      required:
+        - id
+        - title
+        - createdAt
+
+    OpenaiMessage:
+      type: object
+      properties:
+        id:
+          type: integer
+        conversationId:
+          type: integer
+        role:
+          type: string
+        content:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+      required:
+        - id
+        - conversationId
+        - role
+        - content
+        - createdAt
+
+    CreateOpenaiConversationBody:
+      type: object
+      properties:
+        title:
+          type: string
+      required:
+        - title
+
+    SendOpenaiMessageBody:
+      type: object
+      properties:
+        content:
+          type: string
+      required:
+        - content
+
+    SendOpenaiVoiceMessageBody:
+      type: object
+      properties:
+        audio:
+          type: string
+          description: Base64-encoded audio data
+      required:
+        - audio
+
+    OpenaiConversationWithMessages:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+        messages:
+          type: array
+          items:
+            $ref: "#/components/schemas/OpenaiMessage"
+      required:
+        - id
+        - title
+        - createdAt
+        - messages
+
+    OpenaiError:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+
+    PlanSnapshot:
+      type: object
+      properties:
+        participants:
+          type: integer
+        planAssets:
+          type: number
+        avgBalance:
+          type: number
+        participationRate:
+          type: number
+        avgContributionRate:
+          type: number
+        employerMatch:
+          type: number
+        netFlows:
+          type: number
+        diversificationScore:
+          type: integer
+        assetGrowthData:
+          type: array
+          items:
+            type: object
+            properties:
+              quarter:
+                type: string
+              assets:
+                type: number
+              participants:
+                type: integer
+            required:
+              - quarter
+              - assets
+              - participants
+        contributionTrendData:
+          type: array
+          items:
+            type: object
+            properties:
+              quarter:
+                type: string
+              deferralRate:
+                type: number
+              avgDeferral:
+                type: number
+            required:
+              - quarter
+              - deferralRate
+              - avgDeferral
+        morningstarCategories:
+          type: array
+          items:
+            type: object
+            properties:
+              category:
+                type: string
+              funds:
+                type: integer
+              planAssets:
+                type: number
+              percentAssets:
+                type: number
+              vsTarget:
+                type: number
+            required:
+              - category
+              - funds
+              - planAssets
+              - percentAssets
+              - vsTarget
+        executiveInsights:
+          type: object
+          properties:
+            strengths:
+              type: array
+              items:
+                type: string
+            keyRisks:
+              type: array
+              items:
+                type: string
+            opportunities:
+              type: array
+              items:
+                type: string
+          required:
+            - strengths
+            - keyRisks
+            - opportunities
+      required:
+        - participants
+        - planAssets
+        - avgBalance
+        - participationRate
+        - avgContributionRate
+        - employerMatch
+        - netFlows
+        - diversificationScore
+        - assetGrowthData
+        - contributionTrendData
+        - morningstarCategories
+        - executiveInsights
+
+    AllocationAnalysis:
+      type: object
+      properties:
+        currentAllocation:
+          type: array
+          items:
+            type: object
+            properties:
+              category:
+                type: string
+              currentPct:
+                type: number
+              proposedPct:
+                type: number
+              benchmark:
+                type: number
+              change:
+                type: number
+            required:
+              - category
+              - currentPct
+              - proposedPct
+              - benchmark
+              - change
+        diversificationScore:
+          type: integer
+        proposedScore:
+          type: integer
+        insights:
+          type: array
+          items:
+            type: object
+            properties:
+              type:
+                type: string
+              title:
+                type: string
+              description:
+                type: string
+            required:
+              - type
+              - title
+              - description
+      required:
+        - currentAllocation
+        - diversificationScore
+        - proposedScore
+        - insights
+
+    HoldingsAnalysis:
+      type: object
+      properties:
+        holdingsOverlap:
+          type: number
+        concentrationRisk:
+          type: number
+        activeShare:
+          type: number
+        top10Exposure:
+          type: number
+        diversificationImprovement:
+          type: number
+        topHoldings:
+          type: array
+          items:
+            type: object
+            properties:
+              company:
+                type: string
+              sector:
+                type: string
+              currentExposure:
+                type: number
+              proposedExposure:
+                type: number
+              delta:
+                type: number
+              notes:
+                type: string
+            required:
+              - company
+              - sector
+              - currentExposure
+              - proposedExposure
+              - delta
+              - notes
+        portfolioInsights:
+          type: array
+          items:
+            type: object
+            properties:
+              type:
+                type: string
+              title:
+                type: string
+              description:
+                type: string
+            required:
+              - type
+              - title
+              - description
+      required:
+        - holdingsOverlap
+        - concentrationRisk
+        - activeShare
+        - top10Exposure
+        - diversificationImprovement
+        - topHoldings
+        - portfolioInsights
+
+    ProposalData:
+      type: object
+      properties:
+        totalChanges:
+          type: integer
+        adds:
+          type: integer
+        reductions:
+          type: integer
+        estimatedTurnover:
+          type: number
+        feeImpact:
+          type: number
+        committeeReadiness:
+          type: string
+        positions:
+          type: array
+          items:
+            type: object
+            properties:
+              type:
+                type: string
+              currentHolding:
+                type: string
+              ticker:
+                type: string
+              proposedFund:
+                type: string
+              currentWeight:
+                type: number
+              proposedWeight:
+                type: number
+              change:
+                type: number
+              feeDelta:
+                type: number
+              return1y:
+                type: number
+              return3y:
+                type: number
+              return5y:
+                type: number
+              rationale:
+                type: string
+              priority:
+                type: string
+              status:
+                type: string
+            required:
+              - type
+              - currentHolding
+              - ticker
+              - proposedFund
+              - currentWeight
+              - proposedWeight
+              - change
+              - feeDelta
+              - return1y
+              - return3y
+              - return5y
+              - rationale
+              - priority
+              - status
+        recommendationSummary:
+          type: object
+          properties:
+            topSwaps:
+              type: array
+              items:
+                type: object
+                properties:
+                  from:
+                    type: string
+                  to:
+                    type: string
+                  change:
+                    type: integer
+                required:
+                  - from
+                  - to
+                  - change
+            strategicRationale:
+              type: string
+          required:
+            - topSwaps
+            - strategicRationale
+      required:
+        - totalChanges
+        - adds
+        - reductions
+        - estimatedTurnover
+        - feeImpact
+        - committeeReadiness
+        - positions
+        - recommendationSummary
+
+    ParticipantOutcomes:
+      type: object
+      properties:
+        planFitScore:
+          type: integer
+        participantOutcomeScore:
+          type: integer
+        feeImpact:
+          type: number
+        targetDateAlignment:
+          type: number
+        retirementReadiness:
+          type: number
+        committeeConfidence:
+          type: string
+        expectedOutcomes:
+          type: array
+          items:
+            type: object
+            properties:
+              metric:
+                type: string
+              currentLineup:
+                type: number
+              proposedLineup:
+                type: number
+              improvement:
+                type: number
+            required:
+              - metric
+              - currentLineup
+              - proposedLineup
+              - improvement
+        outcomeNarrative:
+          type: array
+          items:
+            type: string
+        scenarioAnalysis:
+          type: object
+          properties:
+            conservative:
+              type: object
+              properties:
+                annualReturn:
+                  type: number
+                retirementReadiness:
+                  type: number
+                replacementRatio:
+                  type: number
+                endingWealth:
+                  type: integer
+              required:
+                - annualReturn
+                - retirementReadiness
+                - replacementRatio
+                - endingWealth
+            base:
+              type: object
+              properties:
+                annualReturn:
+                  type: number
+                retirementReadiness:
+                  type: number
+                replacementRatio:
+                  type: number
+                endingWealth:
+                  type: integer
+              required:
+                - annualReturn
+                - retirementReadiness
+                - replacementRatio
+                - endingWealth
+            upside:
+              type: object
+              properties:
+                annualReturn:
+                  type: number
+                retirementReadiness:
+                  type: number
+                replacementRatio:
+                  type: number
+                endingWealth:
+                  type: integer
+              required:
+                - annualReturn
+                - retirementReadiness
+                - replacementRatio
+                - endingWealth
+          required:
+            - conservative
+            - base
+            - upside
+      required:
+        - planFitScore
+        - participantOutcomeScore
+        - feeImpact
+        - targetDateAlignment
+        - retirementReadiness
+        - committeeConfidence
+        - expectedOutcomes
+        - outcomeNarrative
+        - scenarioAnalysis
+
+    AdvisorCopilotContext:
+      type: object
+      properties:
+        clientName:
+          type: string
+        meetingType:
+          type: string
+        planAssets:
+          type: number
+        participants:
+          type: integer
+        keyMetrics:
+          type: object
+          additionalProperties:
+            type: string
+        agendaItems:
+          type: array
+          items:
+            type: string
+        suggestedTopics:
+          type: array
+          items:
+            type: string
+        likelyObjections:
+          type: array
+          items:
+            type: string
+      required:
+        - clientName
+        - meetingType
+        - planAssets
+        - participants
+        - keyMetrics
+        - agendaItems
+        - suggestedTopics
+        - likelyObjections
+
+    GeneratePitchBookBody:
+      type: object
+      properties:
+        clientName:
+          type: string
+        sections:
+          type: array
+          items:
+            type: string
+        style:
+          type: string
+      required:
+        - clientName
+        - sections
+        - style

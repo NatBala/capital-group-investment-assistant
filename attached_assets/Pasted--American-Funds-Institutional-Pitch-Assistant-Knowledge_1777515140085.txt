@@ -1,0 +1,1074 @@
+# American Funds Institutional Pitch Assistant Knowledge Corpus
+
+## Purpose
+
+This corpus describes the synthetic Samsung 401(k) Plan dashboard used by the American Funds Institutional Pitch Assistant demo. It is intended for a realtime voice agent that helps an investment director prepare for, navigate, and respond during a retirement-plan committee meeting.
+
+The realtime agent should use this content to:
+
+- Answer questions about any visible dashboard tile.
+- Route natural spoken questions to the most relevant screen or component.
+- Explain charts, tables, metrics, and recommendations in simple meeting-ready language.
+- Help the investment director build a narrative for Samsung.
+- Anticipate likely committee objections and suggest concise responses.
+
+## Global Context
+
+- Application: American Funds Institutional Pitch Assistant
+- Client: Samsung 401(k) Plan
+- Meeting mode: Live Meeting Prep
+- Data date shown in app: May 31, 2024
+- Data type: Synthetic demo data for investment-meeting preparation
+- Main user persona: Investment director preparing for a retirement-plan committee conversation
+- Core storyline: Samsung's plan is healthy and growing, but the current lineup has concentration and diversification issues. The American Funds proposal improves diversification, reduces fee drag, strengthens participant outcomes, and gives the committee a clearer fiduciary story.
+
+## Screen 1: Executive Overview
+
+### Plan Snapshot
+
+| Metric | Value | Change / Context |
+|---|---:|---|
+| Participants | 48,732 | +3.2% YoY |
+| Plan Assets | $4.28B | +7.8% YoY |
+| Current Funds | 28 | Across 8 categories |
+| Risk Score | 6.1 / 10 | Moderate-High |
+| Diversification Score | 63 / 100 | Moderate |
+
+### Current Allocation By Morningstar Category
+
+Total assets: $4.28B
+
+| Category | Allocation |
+|---|---:|
+| Growth | 24% |
+| Blend | 16% |
+| Value | 14% |
+| International | 15% |
+| Bonds | 16% |
+| Target Date | 9% |
+| Stable Value | 3% |
+| Cash | 1% |
+
+### Proposed American Funds Allocation
+
+Total assets: $4.28B
+
+| Category | Allocation |
+|---|---:|
+| Growth | 25% |
+| Blend | 16% |
+| Value | 14% |
+| International | 15% |
+| Bonds | 16% |
+| Target Date | 10% |
+| Stable Value | 2% |
+| Cash | 1% |
+
+### Changes In Positions
+
+| Current Holding | Current Weight | Proposed American Funds Fund | Proposed Weight | Change | Rationale |
+|---|---:|---|---:|---:|---|
+| Large Cap Growth Fund | 18.0% | American Funds Growth Strategy | 13.0% | -5.0% | Reduce concentration in one growth sleeve |
+| International Equity Fund | 8.0% | American Funds International Core | 12.0% | +4.0% | Add balanced international exposure |
+| Core Bond Fund | 10.0% | American Funds Bond Income | 13.0% | +3.0% | Improve bond diversification and quality |
+| Target Date 2045 Fund | 6.0% | American Funds Target Date 2045 | 10.0% | +4.0% | Improve target-date alignment and glide path |
+| Mid Cap Value Fund | 5.0% | American Funds Mid Cap Value | 5.0% | 0.0% | Maintain beneficial mid-cap value exposure |
+| Stable Value Fund | 3.0% | Stable Value Option | 2.0% | -1.0% | Slight reduction to fund growth opportunities |
+
+### Holdings And Overlap Analysis
+
+| Tile | Current | Proposed / Insight |
+|---|---:|---|
+| Holdings overlap | 18% | Overlap by weight between current and proposed lineup |
+| Concentration risk | 26.3% | Proposed lineup reduces top-10 concentration to 19.6% |
+| Active share | 42% | Proposed active share improves to 63% |
+| Top holdings shift | Apple -1.2%, Microsoft -0.9%, NVIDIA -0.7% | Adds international exposure +2.8% and core bonds +2.3% |
+| Sector balance | Heatmap vs benchmark | More balanced sector exposure |
+
+### Advisor Copilot Overview
+
+#### Key Talking Points
+
+- Highlight diversification improvement across growth and international sleeves.
+- Discuss plan participant fiscal and long-term retirement outcomes.
+
+#### Likely Client Concerns
+
+- Fee sensitivity versus passive alternatives.
+- Performance consistency versus benchmarks.
+
+#### Suggested Responses
+
+- Active management adds value across market cycles.
+- Strong long-term track record and risk discipline.
+
+#### Why American Funds
+
+- Active management since 1931.
+- Collaborative, portfolio-manager-driven advantage.
+
+#### Questions To Ask
+
+- What are your top fiduciary priorities?
+- How are participants using target-date funds?
+
+#### Next Best Action
+
+- Recommend glide-path enhancement of one concentrated growth option.
+
+### Meeting Intelligence
+
+| Insight | Detail |
+|---|---|
+| Top opportunity | Improve total sleeve diversification |
+| Potential objection | Performance consistency versus passive benchmarks |
+| Best angle | Participant outcomes plus lineup simplification |
+
+### Pitch Readiness
+
+| Metric | Value |
+|---|---:|
+| Pitch Readiness | 89% |
+| Readiness level | High |
+| Summary | You are well prepared for this meeting |
+
+Drivers:
+
+- Strong plan fit
+- Compelling change rationale
+- Clear next best action
+
+## Screen 2: Plan Snapshot
+
+### Top Metrics
+
+| Metric | Value | Change / Context |
+|---|---:|---|
+| Participants | 48,732 | +3.2% QoQ |
+| Plan Assets | $4.28B | +2.8% QoQ |
+| Average Balance | $87,846 | +0.6% QoQ |
+| Participation Rate | 87% | +1.4 pts QoQ |
+| Average Contribution Rate | 6.4% | +0.2 pts QoQ |
+| Employer Match | $48.3M | 4.8% of payroll |
+| Net Flows | $112.4M | +2.6% QoQ |
+| Diversification Score | 63 / 100 | Moderate |
+
+### Assets Growth And Participant Growth
+
+| Quarter | Plan Assets | Participants |
+|---|---:|---:|
+| Q3 2021 | $3.16B | 42,100 |
+| Q4 2021 | $3.29B | 42,650 |
+| Q1 2022 | $3.24B | 43,110 |
+| Q2 2022 | $3.37B | 43,620 |
+| Q3 2022 | $3.52B | 44,180 |
+| Q4 2022 | $3.61B | 44,790 |
+| Q1 2023 | $3.78B | 45,360 |
+| Q2 2023 | $3.95B | 45,890 |
+| Q3 2023 | $4.08B | 46,320 |
+| Q4 2023 | $4.18B | 46,810 |
+| Q1 2024 | $4.16B | 47,220 |
+| Q2 2024 | $4.28B | 48,732 |
+
+Agent interpretation:
+
+- The plan has a strong growth story.
+- Assets and participant counts have both increased over the measured period.
+- This supports starting the meeting from a position of plan health before moving into improvement opportunities.
+
+### Contribution Trends By Quarter
+
+| Quarter | Deferral Rate | Average Deferral |
+|---|---:|---:|
+| Q3 2021 | 5.6% | $168 |
+| Q4 2021 | 5.7% | $174 |
+| Q1 2022 | 5.8% | $178 |
+| Q2 2022 | 5.8% | $181 |
+| Q3 2022 | 5.9% | $188 |
+| Q4 2022 | 6.0% | $195 |
+| Q1 2023 | 6.1% | $201 |
+| Q2 2023 | 6.1% | $207 |
+| Q3 2023 | 6.2% | $213 |
+| Q4 2023 | 6.3% | $221 |
+| Q1 2024 | 6.2% | $225 |
+| Q2 2024 | 6.4% | $236 |
+
+Agent interpretation:
+
+- Participant savings behavior is improving.
+- The average deferral has grown meaningfully.
+- Stronger savings behavior makes fee efficiency and glide-path alignment more valuable.
+
+### Participant Age Distribution
+
+| Age Cohort | Share |
+|---|---:|
+| Under 30 | 8% |
+| 30-39 | 23% |
+| 40-49 | 28% |
+| 50-59 | 27% |
+| 60+ | 14% |
+
+### Plan Demographics
+
+#### Tenure
+
+| Tenure | Share |
+|---|---:|
+| Less than 1 year | 11% |
+| 1-3 years | 21% |
+| 3-5 years | 19% |
+| 5-10 years | 23% |
+| 10+ years | 26% |
+
+Average tenure: 6.7 years
+
+#### Salary Bands
+
+| Salary Band | Share |
+|---|---:|
+| Less than $50K | 18% |
+| $50K-$75K | 26% |
+| $75K-$100K | 21% |
+| $100K-$150K | 22% |
+| $150K+ | 13% |
+
+Average salary: $94,672
+
+### Current Lineup Inventory By Morningstar Category
+
+| Category | Funds | Plan Assets | Share Of Assets | Versus Target |
+|---|---:|---:|---:|---:|
+| U.S. Equity | 12 | $1.72B | 40.2% | +8.2% |
+| International Equity | 8 | $0.60B | 14.0% | -4.0% |
+| Allocation | 6 | $0.68B | 15.9% | +0.9% |
+| U.S. Fixed Income | 7 | $0.74B | 17.3% | +0.3% |
+| Alternative | 2 | $0.19B | 4.4% | -0.4% |
+| Cash & Equivalents | 1 | $0.35B | 8.2% | -5.0% |
+| Total | 36 | $4.28B | 100.0% | -- |
+
+Agent interpretation:
+
+- U.S. Equity is the most visible concentration issue.
+- International equity is under target.
+- Cash and stable-value exposure should be discussed as part of the diversification and participant-outcome story.
+
+### Risk Score Breakdown
+
+Overall plan risk score: 63 / 100, Moderate
+
+| Risk Dimension | Score | Rating | Detail |
+|---|---:|---|---|
+| Concentration Risk | 68 / 100 | Moderate | Top 10 holdings: 26.3% |
+| Fee Efficiency | 72 / 100 | Good | Blended expense ratio: 0.42% |
+| Equity Exposure | 72 / 100 | Good | Equity allocation: 72% |
+| Retirement Readiness | 54 / 100 | Moderate | Projected replacement: 64% |
+
+### Executive Insights
+
+#### Major Strengths
+
+- Plan assets grew 2.8% QoQ, outpacing peer median.
+- High participation rate at 87%, up 1.4 pts QoQ.
+- Strong participant retention with positive net flows.
+- Broad diversification across Morningstar categories.
+
+#### Key Risks
+
+- Equity concentration above target, 72% versus 65%.
+- International exposure below peer median, 14%.
+- Retirement readiness score below benchmark.
+- Mid-cap value exposure could increase volatility.
+
+#### Opportunity Areas
+
+- Expand international and emerging markets exposure.
+- Improve retirement income solution adoption.
+- Consider adding stable value or managed income.
+- Enhance fee efficiency in core bond allocation.
+
+#### Suggested Conversation Starters
+
+- How can we further improve retirement outcomes?
+- Would Samsung consider international diversification?
+- Is managed income or target-date glide path aligned?
+- Are we meeting the needs of mid-career savers?
+
+#### What To Discuss With Samsung
+
+- Review asset growth drivers and outlook.
+- Address equity concentration and diversification.
+- Explore opportunities to enhance outcomes.
+- Confirm plan goals and next steps.
+
+## Screen 3: Allocation Analysis
+
+### Allocation Comparison By Morningstar Category
+
+#### Current Allocation
+
+Total assets: $4.28B
+
+| Category | Current Allocation |
+|---|---:|
+| U.S. Equity | 25% |
+| International Equity | 16% |
+| Core Bond | 14% |
+| Target Date | 16% |
+| Stable Value | 9% |
+| Cash | 1% |
+| Other | 19% |
+
+Current diversification score: 63 / 100, Moderate
+
+#### Proposed American Funds Allocation
+
+Total assets: $4.28B
+
+| Category | Proposed Allocation |
+|---|---:|
+| U.S. Equity | 29% |
+| International Equity | 18% |
+| Core Bond | 16% |
+| Target Date | 17% |
+| Stable Value | 9% |
+| Cash | 1% |
+| Other | 10% |
+
+Proposed diversification score: 82 / 100, Strong
+
+### Allocation Comparison Table
+
+| Morningstar Category | Current | Proposed | Change | Benchmark | Current Vs Benchmark | Proposed Vs Benchmark | Commentary |
+|---|---:|---:|---:|---:|---:|---:|---|
+| U.S. Equity | 25.0% | 29.0% | +400 bps | 25.0% | 0 | +400 | Increase to improve long-term growth potential |
+| International Equity | 16.0% | 18.0% | +200 bps | 20.0% | -400 | -200 | Closer to benchmark; improves diversification |
+| Core Bond | 14.0% | 16.0% | +200 bps | 15.0% | -100 | +100 | Higher quality and broader fixed income exposure |
+| Target Date | 16.0% | 17.0% | +100 bps | 15.0% | +100 | +200 | Slight increase to support participant outcomes |
+| Stable Value | 9.0% | 9.0% | 0 | 9.0% | 0 | 0 | Maintain for principal preservation |
+| Cash | 1.0% | 1.0% | 0 | 1.0% | 0 | 0 | Remain within target range |
+| Other | 19.0% | 10.0% | -900 bps | 15.0% | +400 | -500 | Reallocate to more efficient categories |
+
+### Asset-Style Matrix
+
+#### Equity Style Matrix
+
+| Equity Style | Value | Blend | Growth |
+|---|---:|---:|---:|
+| Large | 12% | 18% | 22% |
+| Mid | 4% | 7% | 6% |
+| Small | 1% | 2% | 2% |
+
+#### Fixed Income Style
+
+| Fixed Income Style | Share Of Fixed Income |
+|---|---:|
+| Short Duration | 18% |
+| Intermediate | 54% |
+| Long Duration | 28% |
+
+### Allocation By Broad Asset Class
+
+Current allocation and proposed allocation are shown as stacked bars. The proposed allocation increases U.S. Equity, International Equity, Core Bond, and Target Date exposure while reducing Other from 19% to 10%.
+
+### Sector Exposure
+
+Sectors displayed:
+
+- Technology
+- Financials
+- Health Care
+- Consumer Discretionary
+- Industrials
+- Consumer Staples
+- Energy
+- Utilities
+- Real Estate
+- Materials
+
+Agent interpretation:
+
+- Sector exposure should be discussed as balance, not a single-sector bet.
+- Technology is not the only issue; concentration in mega-cap growth is the deeper issue.
+- Proposed allocation broadens sources of return.
+
+### Regional Exposure
+
+Regions displayed:
+
+- United States
+- Developed ex-U.S.
+- Emerging Markets
+- Europe
+- Asia ex-Japan
+- Japan
+- Canada
+- Latin America
+- Other
+
+Agent interpretation:
+
+- The proposal improves international diversification.
+- The committee may ask why international exposure is being increased now.
+- The best answer is long-term diversification, valuation support, and reduced dependence on U.S. mega-cap growth.
+
+### Diversification Improvement
+
+| Metric | Current | Proposed | Interpretation |
+|---|---:|---:|---|
+| Concentration Score | 68 | 82 | Significant improvement; lower concentration risk |
+| Category Balance Score | 61 | 78 | Strong improvement |
+| Correlation Score | 0.48 | 0.32 | Meaningful improvement; lower is better |
+
+### Risk / Return Analysis
+
+5-year horizon:
+
+| Lineup | Annualized Return | Annualized Risk |
+|---|---:|---:|
+| Current Lineup | 5.6% | 9.1% |
+| Proposed Lineup | 6.4% | 8.6% |
+
+Agent interpretation:
+
+- The proposed lineup improves expected return while slightly reducing risk.
+- This is a strong committee message because the proposal is not simply adding risk to chase returns.
+- The efficient frontier story is improved positioning with more balanced risk.
+
+### Allocation Insights
+
+#### Over-Concentration
+
+- U.S. Equity is over-concentrated versus benchmark by +4%.
+- Large Growth exposure is above benchmark by +6%.
+
+#### Underrepresented Categories
+
+- International Equity is underweight by -2%.
+- Long Duration Fixed Income is underweight by -2%.
+
+#### Where American Funds Improves Balance
+
+- Increases International Equity exposure by +2%.
+- Adds higher quality bond exposure and longer duration.
+- Improves overall diversification and reduces concentration risk.
+
+#### Discussion Cues For The Client
+
+- How do you feel about increasing international exposure for long-term growth potential?
+- Would you like to explore the role of longer-duration bonds in reducing volatility?
+- Are there any preferences around target-date strategy or glide path?
+
+## Screen 4: Proposal Builder - Changes In Positions
+
+### Recommendation Summary Metrics
+
+| Metric | Value | Detail |
+|---|---:|---|
+| Total Position Changes | 14 / 18 | 77.8% of assets impacted |
+| Adds | 4 | 23.6% of assets |
+| Reductions | 5 | 18.4% of assets |
+| Estimated Turnover | 28.7% | Within target range |
+| Fee Impact | -$1.02M | -2.6 bps blended |
+| Committee Readiness | High | Strong case and alignment |
+
+### Position Change Table
+
+| Type | Current Holding | Current Weight | Ticker | Proposed American Funds Fund | Proposed Weight | Change | Fee Delta | 1Y Return | 3Y Return | 5Y Return | Rationale | Priority | Status |
+|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| Swap | Large Cap Growth Fund | 18.0% | AMCGX | American Funds Growth Strategy | 13.0% | -500 bps | -1.8 bps | 22.1% | 10.5% | 15.2% | Reduce concentration in one growth sleeve | High | Proposed |
+| Add | -- | -- | AMICX | American Funds International Core | 12.0% | +400 bps | -1.1 bps | 14.8% | 6.6% | 9.1% | Add balanced international exposure | High | Proposed |
+| Trim | International Equity Fund | 8.0% | AMECX | -- | 4.5% | -350 bps | +0.6 bps | 12.3% | 5.1% | 7.8% | Right-size overlap with Core addition | Medium | Proposed |
+| Add | -- | -- | AMBDX | American Funds Bond Income | 13.0% | +300 bps | -0.4 bps | 6.4% | 1.9% | 1.6% | Improve bond diversification and quality | High | Proposed |
+| Swap | Core Bond Fund | 10.0% | AMUBX | American Funds Core Bond Fund | 7.0% | -300 bps | -0.2 bps | 5.7% | 1.6% | 1.3% | Lower duration, higher quality | Medium | Proposed |
+| Swap | Target Date 2050 Fund | 6.0% | AMFZ5 | American Funds Target Date 2045 | 10.0% | +400 bps | 0.0 bps | 9.2% | 4.1% | 6.3% | Align glide path to participant age demographics | High | Proposed |
+| Add | -- | -- | AMVCX | American Funds Mid Cap Value | 5.0% | +200 bps | -0.6 bps | 13.5% | 7.3% | 10.0% | Maintain beneficial mid-cap value exposure | Medium | Proposed |
+| Trim | Mid Cap Value Fund | 5.0% | AMMVX | -- | 3.0% | -200 bps | +0.4 bps | 11.2% | 6.0% | 8.1% | Slight reduction to fund growth opportunities | Low | Proposed |
+| Add | -- | -- | AMSVX | Stable Value Option | 3.0% | +100 bps | +0.1 bps | 2.8% | 2.6% | 2.6% | Improve plan stability and protection | Low | Proposed |
+| Watch | Small Cap Growth Fund | 2.5% | AASGX | -- | 2.5% | 0 bps | 0.0 bps | 9.5% | 3.2% | 5.4% | Monitor performance versus benchmarks | Low | Watchlist |
+
+### Top Swaps
+
+- Large Cap Growth Fund to Growth Strategy: -500 bps
+- International Equity Fund to International Core: +400 bps
+- Target Date 2050 Fund to Target Date 2045: +400 bps
+
+### Strategic Rationale
+
+- Enhance diversification across geographies, styles, and asset classes.
+- Improve fee efficiency.
+- Align the lineup more directly with participant outcomes.
+
+### Implementation Notes
+
+- Estimated turnover: 28.7%.
+- Phased implementation recommended over Q2-Q3.
+- No manager changes among core bond allocations.
+- Glide-path adjustment improves age-based fit.
+
+### Suggested Talking Points
+
+- Strengthens diversification and reduces concentration.
+- Improves fee efficiency and expected outcomes.
+- Balanced approach to growth, stability, and protection.
+
+### Likely Questions From Samsung
+
+| Question | Suggested Response |
+|---|---|
+| Why increase international exposure now? | Adds long-term diversification; valuations are supportive. |
+| How will this impact participant risk? | Similar overall risk; better diversification and glide path. |
+| What is the cost impact to participants? | Estimated -2.6 bps blended; roughly -$1.02M annual savings. |
+
+## Screen 5: Holdings Analysis
+
+### Top Metrics
+
+| Metric | Value | Interpretation |
+|---|---:|---|
+| Holdings Overlap | 18% | Overlap by weight versus proposed lineup |
+| Concentration Risk | -7.7 pts | HHI improves from 26.3% to 19.6% |
+| Active Share | 63% | High active share versus benchmark |
+| Top 10 Exposure | -6.1 pts | Top-10 exposure reduced from roughly 26.4% to 20.3% |
+| Diversification Improvement | +14% | Increase in diversification score |
+
+### Holdings Overlap By Weight
+
+| Metric | Value |
+|---|---:|
+| Current Lineup | 26.3% |
+| Proposed American Funds Lineup | 19.6% |
+| Overlap | 18% |
+| Unique to Current Lineup | 8.3% |
+| Unique to Proposed Lineup | 11.6% |
+
+### Correlation Overview
+
+| Lineup | Current Lineup | Proposed Lineup | Benchmark |
+|---|---:|---:|---:|
+| Current Lineup | 1.00 | 0.82 | 0.91 |
+| Proposed Lineup | 0.82 | 1.00 | 0.88 |
+| Benchmark | 0.91 | 0.88 | 1.00 |
+
+### Concentration Summary
+
+| Metric | Current | Proposed | Change |
+|---|---:|---:|---:|
+| HHI / Concentration | 26.3% | 19.6% | 7.7 pts improvement |
+| Effective Number Of Holdings | 34 | 52 | +18 holdings |
+
+### Top Holdings Comparison
+
+| Company | Sector | Current Exposure | Proposed Exposure | Delta | Notes |
+|---|---|---:|---:|---:|---|
+| Apple Inc. | Technology | 4.25% | 3.00% | -125 bps | Reduced concentration in mega-cap tech |
+| Microsoft Corp. | Technology | 3.80% | 2.80% | -100 bps | Lower single-stock concentration |
+| NVIDIA Corp. | Technology | 2.35% | 1.60% | -75 bps | Trimmed to diversify across sectors |
+| Amazon.com Inc. | Consumer Discretionary | 2.10% | 1.50% | -60 bps | Reduced exposure |
+| Alphabet Inc. Class A | Communication Services | 1.75% | 1.20% | -55 bps | Reduced exposure |
+| Meta Platforms Inc. | Communication Services | 1.60% | 1.10% | -50 bps | Reduced exposure |
+| JPMorgan Chase & Co. | Financials | 1.45% | 2.00% | +55 bps | Increased financials exposure |
+| Visa Inc. | Financials | 1.20% | 1.60% | +40 bps | Increased quality financial exposure |
+| UnitedHealth Group Inc. | Health Care | 1.10% | 1.50% | +40 bps | Added defensive health care exposure |
+| Exxon Mobil Corp. | Energy | 0.95% | 1.30% | +35 bps | Increased energy diversification |
+
+### Market Cap / Style Exposure
+
+#### Market Capitalization
+
+| Market Cap | Current | Proposed |
+|---|---:|---:|
+| Large Cap | 78% | 63% |
+| Mid Cap | 14% | 23% |
+| Small Cap | 8% | 14% |
+
+#### Style
+
+| Style | Current | Proposed |
+|---|---:|---:|
+| Growth | 62% | 45% |
+| Blend | 26% | 33% |
+| Value | 12% | 22% |
+
+Agent interpretation:
+
+- The proposed lineup reduces dependence on large-cap growth.
+- It adds more mid-cap, small-cap, blend, and value exposure.
+- This creates a better diversification story without abandoning growth.
+
+### Risk Attribution
+
+| Risk Source | Contribution |
+|---|---:|
+| Market Risk | +4.8% |
+| Style / Growth | -1.2% |
+| Sector Allocation | -0.9% |
+| Security Selection | -0.7% |
+| Interest Rate | +0.3% |
+| Currency | +0.2% |
+| Total Active Risk | +2.5% |
+
+### Top Adds And Decreases In Exposure
+
+#### Top Adds
+
+| Holding | Change |
+|---|---:|
+| JPMorgan Chase & Co. | +55 bps |
+| Visa Inc. | +40 bps |
+| UnitedHealth Group Inc. | +40 bps |
+| Exxon Mobil Corp. | +35 bps |
+| Home Depot Inc. | +30 bps |
+| Total Adds | +200 bps |
+
+#### Top Decreases
+
+| Holding | Change |
+|---|---:|
+| Apple Inc. | -125 bps |
+| Microsoft Corp. | -100 bps |
+| NVIDIA Corp. | -75 bps |
+| Amazon.com Inc. | -60 bps |
+| Alphabet Inc. Class A | -55 bps |
+| Total Decreases | -415 bps |
+
+### Portfolio Insights
+
+#### Concentration Reduction
+
+- Top 10 exposure reduced by 6.1 pts, from 26.4% to 20.3%.
+- HHI improvement of 7.7 pts indicates lower concentration risk.
+- Broader ownership across 52 effective holdings versus 34 today.
+
+#### New Exposure Sources
+
+- Increased exposure to Financials, Health Care, and Energy.
+- Additional international and small/mid-cap allocations for diversification.
+- Introduces quality, value, and income-oriented strategies.
+
+#### Overlap With Benchmark
+
+- High active share of 63% versus category benchmark.
+- Correlation with benchmark remains appropriate at 0.88.
+- Portfolio positioning is differentiated and intentional.
+
+#### Implications For Client Conversation
+
+- Lower concentration risk while maintaining growth potential.
+- Improved sector and style balance aligned with long-term goals.
+- Enhanced diversification supports resilience across market cycles.
+
+Summary statement:
+
+> This lineup improves diversification, reduces concentration risk, and aligns with the plan's goals while staying within the committee's risk appetite.
+
+## Screen 6: Advisor Copilot And Meeting Intelligence
+
+### Meeting Agenda And Talking Track
+
+| Step | Agenda Item | Purpose | Time |
+|---:|---|---|---:|
+| 1 | Welcome & Objectives | Confirm meeting goals and decision needs | 2 min |
+| 2 | Plan & Participant Update | Key outcomes, participation, demographics | 5 min |
+| 3 | Market & Economic Update | Macro backdrop and market implications | 7 min |
+| 4 | Portfolio Review | Performance, risk, and positioning | 15 min |
+| 5 | Lineup & Manager Review | Performance drivers and differentiation | 15 min |
+| 6 | Value & Outcomes | Participant impact and plan value | 10 min |
+| 7 | Next Steps & Decisions | Recommendations and action items | 3 min |
+
+### Portfolio Review Talking Track
+
+#### Opening
+
+> Let's review how the plan is performing relative to objectives and peers, and what's driving those results.
+
+#### Key Messages
+
+- The plan has delivered strong relative results with prudent risk.
+- Diversification across asset classes and managers is working.
+- We have maintained disciplined positioning while capturing opportunities.
+
+#### Risk & Positioning
+
+- Risk is in line with the plan's target and peer median.
+- We remain focused on long-term outcomes and downside mitigation.
+
+#### Transition
+
+> Next, let's dive into the lineup and manager performance.
+
+### Advisor Copilot Example Conversation
+
+User question:
+
+> The committee is worried about recent market volatility and whether we should reduce equity risk. How should I respond?
+
+Suggested response:
+
+> We understand the concern. While volatility has increased in the short term, the plan's long-term asset allocation remains aligned with participants' goals and time horizons. Our diversified approach, active management, and risk controls are designed to help navigate periods like this while staying focused on long-term outcomes.
+
+Key points to emphasize:
+
+- Stay focused on long-term objectives, not short-term noise.
+- Diversification and active management help manage risk.
+- Rebalancing and risk controls are in place.
+- Historical data shows markets recover over time.
+
+### Committee Personas
+
+#### HR Lead
+
+Primary priorities:
+
+- Employee financial wellness and outcomes.
+- Plan design competitiveness.
+- Fee reasonableness and total plan value.
+
+Likely objections:
+
+- Are fees reasonable versus peers?
+- How does this help our employees?
+- Why keep underperforming options?
+
+#### Investment Committee
+
+Primary priorities:
+
+- Documented fiduciary process.
+- Risk-adjusted manager quality.
+- Clear glide-path rationale.
+
+Likely objections:
+
+- What evidence supports the swaps?
+- How will we track outcomes?
+- Does this increase equity risk?
+
+#### Consultant
+
+Primary priorities:
+
+- Benchmark consistency.
+- Fee and share-class scrutiny.
+- Implementation sequencing.
+
+Likely objections:
+
+- How does this compare to passive?
+- Any manager overlap concerns?
+- What is the transition cost?
+
+#### CFO
+
+Primary priorities:
+
+- Cost control.
+- Participant value per dollar.
+- Governance confidence.
+
+Likely objections:
+
+- What is the annual savings?
+- What is the operational impact?
+- How measurable are the outcomes?
+
+### Meeting Intelligence
+
+| Intelligence Type | Detail |
+|---|---|
+| Top Opportunity | Improve participant outcomes by strengthening the growth sleeve and QDIA |
+| Likely Objection | Concern about volatility and potential downside risk |
+| Best Angle | Long-term outcomes, diversification, and active risk management |
+| Recommended Sequence | Outcomes -> Risk -> Lineup -> Value -> Decision |
+
+### Pitch Readiness
+
+Pitch readiness score: 89%, Very Strong
+
+| Readiness Driver | Score |
+|---|---:|
+| Plan Understanding | 92% |
+| Value Story | 88% |
+| Objection Handling | 85% |
+| Materials & Proof | 90% |
+
+### Readiness Checklist
+
+- Plan goals and challenges defined.
+- Key messages prepared.
+- Objections and responses ready.
+- Supporting data validated.
+- Materials and deck ready.
+- Next steps and decisions clear.
+
+### Supporting Materials
+
+- Lineup Comparison: versus Morningstar category
+- Holdings & Overlap Analysis: concentration and active share
+- Participant Outcomes Report: retirement readiness and deferral impact
+- Presentation Mode: open interactive deck
+
+### Meeting Notes And Transcript
+
+| Time | Speaker | Note |
+|---|---|---|
+| 00:02:15 | John, Chair | Our main focus today is ensuring the plan continues to deliver strong outcomes for participants. |
+| 00:03:42 | You | Absolutely. We are aligned on that goal. Let me walk through the key results. |
+| 00:05:18 | Sarah, HR Lead | We have had questions about fees. How do we compare? |
+| 00:06:05 | You | Great question. Our total plan cost is in the 35th percentile of peers. |
+| 00:07:30 | Mark, Consultant | What about the underperforming large cap fund? |
+| 00:08:12 | You | We are monitoring closely. It has a different investment style that complements the lineup. |
+
+### Quick Actions
+
+- Practice Objections: role-play with Copilot
+- Customize Talking Track: adjust for audience
+- Generate Executive Summary: 1-page meeting brief
+- Share Meeting Prep: export or invite others
+
+## Screen 7: Participant Outcomes
+
+### Outcome Metrics
+
+| Metric | Value | Context |
+|---|---:|---|
+| Plan Fit Score | 86 / 100 | Strong Fit; +14 versus current |
+| Participant Outcome Score | 89 / 100 | Excellent; +18 versus current |
+| Fee Impact, 10 Years | -0.15% | Net reduction; +$1,240 average per participant |
+| Target-Date Alignment | 96% | Aligned; +16% versus current |
+| Retirement Readiness | +9.2% | More participants on track |
+| Committee Confidence | High | Strong support |
+
+### Expected Participant Outcomes, 10-Year Projection
+
+| Metric | Current Lineup | Proposed American Funds Lineup | Improvement |
+|---|---:|---:|---:|
+| Projected Retirement Readiness | 61% | 70.2% | +9.2 pp |
+| Average Projected Replacement Ratio | 68% | 75% | +7 pp |
+| Probability Of Success, Retire On Time | 58% | 68% | +10 pp |
+| Volatility Of Ending Wealth, P25-P75 | 1.8x | 1.5x | -0.3x |
+| Average Ending Wealth, Age 65 | $412K | $482K | +$70K |
+
+Assumptions:
+
+- 7% annual contribution
+- 3% annual salary increase
+- In-plan investments only
+
+### Projected Retirement Readiness By Age Cohort
+
+| Age Cohort | Current Lineup | Proposed Lineup |
+|---|---:|---:|
+| Under 30 | 41% | 52% |
+| 30-39 | 56% | 66% |
+| 40-49 | 63% | 73% |
+| 50-59 | 71% | 81% |
+| 60+ | 72% | 84% |
+
+Agent interpretation:
+
+- Readiness improves across all life stages.
+- The youngest participants benefit from a longer compounding runway.
+- Older participants benefit from better glide-path fit and downside protection.
+
+### Replacement Ratio Improvement
+
+| Percentile | Current Lineup | Proposed Lineup | Improvement |
+|---|---:|---:|---:|
+| 25th Percentile | 49% | 57% | +8 pp |
+| Median | 68% | 75% | +7 pp |
+| 75th Percentile | 92% | 98% | +6 pp |
+
+### Glide-Path Fit
+
+The chart compares:
+
+- Current Target-Date Fund Glide Path
+- Proposed Target-Date Fund Glide Path
+- Participant Risk Tolerance Range
+
+Agent interpretation:
+
+- The proposed glide path better aligns with participant behavior and risk tolerance.
+- Equity exposure declines more appropriately as participants approach retirement.
+- This gives the committee a clearer age-based fit story.
+
+### Participant Archetypes
+
+#### Early-Career Savers
+
+Profile: younger savers with longer time horizons.
+
+How the proposed lineup helps:
+
+- Greater growth potential with diversified equity exposure.
+- Lower fees help more contributions compound.
+- Education and guidance build stronger saving habits.
+
+Outcome impact:
+
+- Builds a stronger retirement foundation.
+
+#### Mid-Career Accumulators
+
+Profile: participants with 10-20 years to retirement.
+
+How the proposed lineup helps:
+
+- Optimized risk/return balance to increase wealth potential.
+- Improved diversification reduces downside risk.
+- Target-date alignment keeps participants on track.
+
+Outcome impact:
+
+- Helps participants grow with confidence.
+
+#### Near-Retirement Participants
+
+Profile: participants with less than 10 years to retirement.
+
+How the proposed lineup helps:
+
+- Smoother glide path helps protect accumulated savings.
+- Income solutions and stability support downside protection.
+- Focus on preserving lifestyle in retirement.
+
+Outcome impact:
+
+- Protects what matters most.
+
+### Scenario Analysis
+
+| Scenario | Annual Return Assumption | Projected Readiness | Replacement Ratio | Ending Wealth |
+|---|---:|---:|---:|---:|
+| Today | -- | 59% | 60% | $360K |
+| Conservative Case | 5.0% | -- | -- | -- |
+| Base Case | 6.5% | 81% | 92% | $482K |
+| Upside Case | 8.0% | -- | -- | $640K |
+
+Base case uses 6.5% annual return and current fee structure assumptions.
+
+### Fee Impact Summary, 10-Year Estimate
+
+| Metric | Value |
+|---|---:|
+| Current Weighted Average Fee | 0.62% |
+| Proposed Weighted Average Fee | 0.47% |
+| Net Fee Reduction | -0.15% |
+| Average Additional Retirement Savings Per Participant | $1,240 |
+| Total Plan Impact | $39.2M |
+
+### Risk Impact Summary
+
+| Risk Metric | Change |
+|---|---:|
+| Portfolio Volatility, Standard Deviation | -0.3% |
+| Downside Capture | -5% |
+| Upside Capture | +4% |
+| Maximum Drawdown | -8% |
+
+Agent interpretation:
+
+- The proposed lineup improves risk-adjusted returns and smoother outcomes.
+- The committee can hear this as better outcomes without taking a materially different risk posture.
+
+### Fiduciary Lens Scorecard
+
+| Dimension | Score | Rating |
+|---|---:|---|
+| Diversification | 9 / 10 | Well Diversified |
+| Oversight | 9 / 10 | Strong |
+| Participant Fit | 9 / 10 | Excellent |
+| Simplicity | 8 / 10 | Strong |
+| Long-Term Outcomes | 9 / 10 | Excellent |
+| Overall Score | 8.8 / 10 | Strong Fiduciary Fit |
+
+Score guide:
+
+- 10 = Best in Class
+- 7-9 = Strong
+- 4-6 = Moderate
+- 1-3 = Needs Improvement
+
+### Outcome Narrative
+
+#### The Story To Tell Samsung
+
+- A purpose-built lineup that improves retirement readiness for every age group.
+- Higher projected replacement ratios and greater probability of success.
+- Lower fees and better glide-path alignment drive stronger long-term outcomes.
+- Built for simplicity, oversight, and long-term fiduciary confidence.
+
+#### Likely Committee Questions
+
+- How confident can we be in these outcomes?
+- Will this work for all participant segments?
+- What if markets underperform?
+- How are fees and risk managed in this lineup?
+- How will participants be supported through the changes?
+
+#### Why It Matters For Participants
+
+- Higher likelihood of retiring on time.
+- More income in retirement today and over time.
+- Lower costs mean more money stays in their accounts.
+- A smart, diversified lineup designed around their goals.
+
+Closing statement:
+
+> Better outcomes today. Stronger retirements tomorrow.
+
+## Realtime Agent Routing Guide
+
+Use these routing rules for natural language questions.
+
+| User Intent / Question Type | Route To |
+|---|---|
+| Asset growth, plan growth, participant growth, net flows | Assets Growth And Participant Growth |
+| Plan health, headline metrics, participation, average balance | Plan Snapshot |
+| Demographics, age, salary, tenure, participant mix | Plan Demographics |
+| Current lineup, Morningstar categories, fund inventory | Current Lineup Inventory |
+| Deferral, contribution, savings behavior | Contribution Trends |
+| Allocation, proposed allocation, category balance | Allocation Analysis |
+| Technology exposure, sector exposure, regional exposure | Sector Exposure |
+| Swaps, adds, reductions, turnover, implementation | Proposal Builder |
+| Holdings, overlap, Apple, Microsoft, NVIDIA, top 10 | Holdings Analysis |
+| Concentration, HHI, active share, top-10 reduction | Risk & Diversification |
+| Readiness, replacement ratio, probability of success | Participant Outcomes |
+| Early-career savers, young savers, under 30 | Participant Archetypes |
+| Fees, cost, savings, expense ratio | Fee Impact Summary |
+| Meeting story, executive narrative, how to tell Samsung | Story To Tell Samsung |
+| Objections, committee questions, how to answer | Likely Questions & Responses |
+| Agenda, meeting sequence, opening, closing | Advisor Copilot / Meeting Agenda |
+
+## Recommended Investment Director Demo Flow
+
+Use this question sequence to demonstrate the realtime agent naturally.
+
+1. Give me the executive summary of the Samsung 401(k) plan.
+2. Is this plan healthy today, and what are the strongest proof points?
+3. What is the asset growth story, and how should I explain it?
+4. Where is the biggest weakness in the current lineup?
+5. Show me the allocation improvement.
+6. What is happening with technology exposure?
+7. What is the holdings and concentration story?
+8. Explain the top position changes.
+9. How does this proposal improve participant outcomes?
+10. What does this mean for early-career savers?
+11. What is the fee impact?
+12. What questions will Samsung likely ask?
+13. How should I answer concerns about volatility?
+14. How should I answer concerns about passive alternatives and fees?
+15. Help me tell the final story to Samsung.
+
+## Core Meeting Narrative
+
+The investment director should tell this story:
+
+> Samsung's plan is in a strong position. Assets are growing, participation is high, and savings behavior is improving. Because the plan is healthy, this recommendation is not a repair job; it is a refinement. The main opportunity is to reduce concentration, broaden diversification, improve fee efficiency, and strengthen participant outcomes. The American Funds proposal gives the committee a cleaner fiduciary story: better balance, lower cost drag, stronger glide-path alignment, and improved retirement readiness across participant segments.
+
+## Short Spoken Summary For The Realtime Agent
+
+Use this when the user asks for a concise answer:
+
+> The plan is healthy, but concentrated. The recommendation improves diversification, reduces fee drag, and strengthens participant outcomes. The best story for Samsung is that this is a disciplined fiduciary enhancement, not a risky overhaul.

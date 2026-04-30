@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Capital Group Investment Assistant"
+version = "1.0.0"
+id = "artifacts/capital-group"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18591
+
+[services.development]
+run = "pnpm --filter @workspace/capital-group run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/capital-group", "run", "build" ]
+publicDir = "artifacts/capital-group/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18591"
+BASE_PATH = "/"

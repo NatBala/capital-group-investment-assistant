@@ -1,0 +1,25 @@
+uploads = []
+
+[[generated]]
+id = "QyXs8wvD64xDUcJeW4ZYc"
+uri = "file://artifacts/capital-group/public/pitch-slide-1.png"
+type = "image"
+title = "pitch book slide 1 executive overview"
+
+[[generated]]
+id = "vdUuGHRcRVSwdfbGnoBE9"
+uri = "file://artifacts/capital-group/public/pitch-slide-2.png"
+type = "image"
+title = "pitch book slide 2 lineup outcomes"
+
+[[outputs]]
+id = "aS7O0mKsDFLJKE1ha4oMq"
+uri = "file://artifacts/capital-group/public/pitch-slide-1.png"
+type = "image"
+title = "Slide 1 — Executive Overview"
+
+[[outputs]]
+id = "_qHmqfDlFNu2YJUtm8PQ1"
+uri = "file://artifacts/capital-group/public/pitch-slide-2.png"
+type = "image"
+title = "Slide 2 — Proposed Lineup & Outcomes"
